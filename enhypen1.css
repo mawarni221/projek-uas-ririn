@@ -1,0 +1,295 @@
+body {
+    font-family: "Milonga", serif;
+}
+
+.main-color {
+    background-color: black !important;
+}
+
+.banner1 {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('banner.enhypen.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner2 {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('banner.enhypen2.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: bold;
+    font-size: 16px;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: 5px; 
+}
+
+h3 {
+    font-weight: bold;
+    letter-spacing: 5px; 
+    text-shadow: 3px 3px 10px white;
+}
+
+h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: bold;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: 5px; 
+}
+
+h1 {
+    font-weight: bold;
+    letter-spacing: 5px; 
+    text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.9);
+}
+
+p {
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 3px; 
+}
+
+footer {
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.product-card{
+  background:#fff;
+  border:none;
+  border-radius:18px;
+  padding:15px;
+  transition:.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.product-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.album-list {
+   text-align: center;
+}
+
+.album-item {
+   margin: 20px 0;
+   opacity: 0; /* Sembunyi di awal */
+   transform: translateY(20px); /* Geser sedikit ke bawah */
+   animation: fadeInMove 1.5s ease forwards;
+}
+
+        /* Variasi jeda waktu (delay) agar muncul bergantian */
+        .item-1 { animation-delay: 2.0s; }
+        .item-2 { animation-delay: 2.6s; }
+        .item-3 { animation-delay: 3.2s; }
+        .item-4 { animation-delay: 3.8s; }
+
+        /* Keyframes untuk animasi */
+        @keyframes fadeInMove {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+.member-list {
+   text-align: center;
+}
+
+.member-item {
+   margin: 20px 0;
+   opacity: 0; /* Sembunyi di awal */
+   transform: translateY(20px); /* Geser sedikit ke bawah */
+   animation: fadeInMove 1.5s ease forwards;
+}
+
+.item-1 { animation-delay: 2.0s; }
+.item-2 { animation-delay: 2.6s; }
+.item-3 { animation-delay: 3.2s; }
+.item-4 { animation-delay: 3.8s; }
+.item-5 { animation-delay: 4.4s; }
+.item-6 { animation-delay: 5.0s; }
+.item-7 { animation-delay: 5.6s; }
+
+@keyframes fadeInMove {
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+}
+
+.table-container {
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    animation: fadeInPage 5s ease-out;
+}
+
+.table-container1 {
+    display: flex;              /* Mengaktifkan Flexbox */
+    justify-content: center;    /* Mengetengahkan secara horizontal */
+    align-items: center;        /* Mengetengahkan secara vertikal */
+    min-height: 100vh;          /* Tinggi minimal setinggi layar browser */
+    width: 100%;                /* Pastikan lebar pembungkus penuh layar */
+    background-color: #000000;  /* Ubah background menjadi HITAM agar teks putih terlihat */
+    padding: 40px 20px;         /* Memberi ruang agar tidak menempel ke tepi layar */
+    box-sizing: border-box;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background-color: #000000;
+}
+
+thead {
+    background-color: #ffffff; /* Warna ungu muda sesuai gambar */
+}
+
+th {
+    padding: 15px;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: #ffffff;
+    transition: background 1.0s;
+}
+
+tbody tr {
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: slideIn 1.5s ease forwards;
+}
+
+    tr:nth-child(1) { animation-delay: 0.6s; }
+    tr:nth-child(2) { animation-delay: 1.0s; }
+    tr:nth-child(3) { animation-delay: 1.4s; }
+    tr:nth-child(4) { animation-delay: 1.6s; }
+    tr:nth-child(5) { animation-delay: 2.0s; }
+    tr:nth-child(6) { animation-delay: 2.4s; }
+
+    tbody tr:hover {
+    background-color: #b3aeae;
+    cursor: default;
+}
+
+    @keyframes fadeInPage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    to {
+    opacity: 1;
+    transform: translateX(0);
+    }
+}
+
+.rounded-table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: separate; 
+    border-spacing: 0;
+    border: 1px solid #444;
+    border-radius: 20px; /* Mengatur seberapa tumpul ujungnya */
+    overflow: hidden;    /* Memastikan isi tabel tidak keluar dari sudut */
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+}
+.rounded-table1 {
+    width: auto;                /* Tabel akan menyesuaikan lebar kontennya saja */
+    max-width: 95%;             /* Mencegah tabel keluar layar di perangkat kecil */
+    margin: 0 auto;             /* Cadangan untuk mengetengahkan jika Flexbox terganggu */
+    border-collapse: separate;  /* WAJIB agar border-radius berfungsi */
+    border-spacing: 0;
+    border-radius: 20px;        /* Membuat ujung tidak lancip */
+    overflow: hidden;           /* Memotong konten agar mengikuti lekukan */
+    background-color: #000000;  /* Background tabel hitam */
+    color: #ffffff;             /* Teks putih */
+    border: 1px solid #444;     /* Garis tepi tipis agar elegan */
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+h4 {
+    text-align: center;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    font-weight: normal;
+}
+
+table1 {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td1 {
+    padding: 15px 5px;
+    vertical-align: top;
+}
+
+tr1 {
+    border-bottom: 1px solid #444;
+}
+
+.label-col {
+    width: 20%;
+}
+
+.separator-col {
+    width: 5%;
+    text-align: center;
+}
+
+input[type="text"], textarea, select {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 2px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    width: 250px;
+    height: 80px;
+}
+
+.button-row {
+    border-bottom: none; /* Hilangkan garis di baris tombol */
+}
+
+button {
+    margin-top: 20px;
+    cursor: pointer;
+    font-family: 'Times New Roman', serif;
+    padding: 2px 10px;
+}
